@@ -1,8 +1,8 @@
 class DiscordAmRichpresent < Formula
   desc "Show your Apple Music track on Discord"
   homepage "https://github.com/D3ller/discord-am-rich-present"
-  url "https://github.com/D3ller/discord-am-rich-present/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "2b03bfd59e5922a0865c4e7423b0b7b6eb0f72557557d962ec9f1fae712bfbfa"
+  url "https://github.com/D3ller/discord-am-rich-present/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3827a47f08770d951133d4ff2cb35cffab4226ebab85a607a33c3f2af3932f6b"
   license "GPL-3.0-or-later"
 
   depends_on :macos
